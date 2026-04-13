@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://csiy53wffvt2u"
+path="res://.godot/imported/Suspense Music - Seeking The Truth (Remastered version in Description).mp3-54677cb1eb91477178bac25df1f273fc.mp3str"
+
+[deps]
+
+source_file="res://Suspense Music - Seeking The Truth (Remastered version in Description).mp3"
+dest_files=["res://.godot/imported/Suspense Music - Seeking The Truth (Remastered version in Description).mp3-54677cb1eb91477178bac25df1f273fc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
